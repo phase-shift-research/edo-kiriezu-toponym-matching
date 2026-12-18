@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 444" width="920" height="444" role="img" aria-labelledby="title desc"><title id="title">保留した869問のうち649問で登録先を再発見</title><desc id="desc">同名候補の数ごとに全問を100パーセントとした。位置で選んだ別候補は同名複数で38問、同名なしで141問。</desc><rect width="920" height="444" rx="14" fill="#f5f3eb"/><g font-family="Yu Gothic, Noto Sans CJK JP, sans-serif" fill="#152f3a">
+<text x="34" y="40" font-size="23" font-weight="700">位置合わせで、名称だけでは決まらなかった869問をどう解いたか</text>
+<rect x="35" y="65" width="15" height="15" fill="#137769"/>
+<text x="58" y="79" font-size="16" font-weight="500">再発見</text>
+<rect x="165" y="65" width="15" height="15" fill="#b94727"/>
+<text x="188" y="79" font-size="16" font-weight="500">別候補</text>
+<rect x="295" y="65" width="15" height="15" fill="#bac5d1"/>
+<text x="318" y="79" font-size="16" font-weight="500">保留</text>
+<text x="605" y="79" font-size="15" font-weight="500">棒の全長は各行の100%を表す</text>
+<text x="35" y="131" font-size="20" font-weight="700">同名が複数　459問</text>
+<rect x="35" y="144" width="759.2592592592592" height="40" fill="#137769"/>
+<rect x="794.2592592592592" y="144" width="70.37037037037037" height="40" fill="#b94727"/>
+<rect x="864.6296296296296" y="144" width="20.37037037037037" height="40" fill="#bac5d1"/>
+<text x="35" y="212" font-size="18" font-weight="500">再発見 410　　 別候補 38　　 保留 11</text>
+<text x="35" y="265" font-size="20" font-weight="700">同名なし　410問</text>
+<rect x="35" y="278" width="495.4878048780488" height="40" fill="#137769"/>
+<rect x="530.4878048780488" y="278" width="292.3170731707317" height="40" fill="#b94727"/>
+<rect x="822.8048780487804" y="278" width="62.19512195121951" height="40" fill="#bac5d1"/>
+<text x="35" y="346" font-size="18" font-weight="500">再発見 239　　 別候補 141　　 保留 30</text>
+<text x="35" y="399" font-size="16" font-weight="500">別候補は登録先以外を選んだ問。史実上の誤りかどうかは別途確認が必要。</text>
+<text x="35" y="425" font-size="13" font-weight="500">ED08-N5　元データ：CODH 江戸マップ地名データセット（CC BY 4.0）　集計・作図：© 2026 phase-shift-research（CC BY 4.0）</text>
+</g></svg>

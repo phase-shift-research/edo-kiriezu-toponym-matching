@@ -1,0 +1,4 @@
+/data/
+/results/queries.csv
+__pycache__/
+*.pyc

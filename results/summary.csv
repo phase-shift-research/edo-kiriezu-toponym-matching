@@ -1,0 +1,13 @@
+﻿stratum,method,n,hit,miss,hold
+all,A,1821,939,13,869
+all,B,1821,1820,0,1
+all,C,1821,1588,192,41
+unique,A,952,939,13,0
+unique,B,952,952,0,0
+unique,C,952,939,13,0
+multiple,A,459,0,0,459
+multiple,B,459,458,0,1
+multiple,C,459,410,38,11
+none,A,410,0,0,410
+none,B,410,410,0,0
+none,C,410,239,141,30
